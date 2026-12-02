@@ -2,6 +2,17 @@
     &--danger {
         background-color: $color-thunderbird;
     }
+
+    &--warning {
+        background-color: $color-notice-warning;
+        border-color: $color-notice-warning;
+        color: #000;
+
+        .c-notice__icon {
+            color: #000;
+            opacity: 1;
+        }
+    }
 }
 
 .sidebar-header-area-site-banner {

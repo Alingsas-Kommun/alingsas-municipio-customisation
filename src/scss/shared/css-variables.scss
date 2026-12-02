@@ -21,6 +21,12 @@
         --c-card--color--primary: #{$color-plantation};
         --c-card--color--primary-contrast: #fff;
         --c-notice--color--danger: #{$color-thunderbird};
+        // Warning notices stay orange. Design Builder --color--warning is the
+        // yellow used by buttons and other chrome, and Styleguide v3 maps
+        // .c-notice--warning onto that token.
+        --c-notice--color--warning: #{$color-notice-warning};
+        --c-notice--color--warning-contrast: #000;
+        --c-notice--color--warning-border: #{$color-notice-warning};
         --o-tooltip--color--alpha: #000;
         --o-tooltip--color--alpha-contrast: #fff;
         --o-tooltip--color--alpha-border: #000;

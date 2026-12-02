@@ -18,6 +18,14 @@
             }
         }
 
+        // Styleguide v3 nests the below-layout rules as
+        // .c-notice .c-notice.c-notice--action-below, so they never match the
+        // notice itself. The default .c-notice__actions stay right-aligned.
+        .c-notice__actions {
+            justify-content: flex-start;
+            margin: calc(var(--base, 8px) * 1) 0 0;
+        }
+
         >[class*=c-notice__]+[class*=c-notice__] {
             margin-left: 0;
         }

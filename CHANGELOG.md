@@ -8,6 +8,8 @@ Format loosely follows [Keep a Changelog](https://keepachangelog.com/).
 ### Fixed
 
 - Video thumbnails show behind the GDPR acceptance box. The opaque surface colour override now only applies to non-video acceptance boxes, so the video box keeps Municipio's default overlay.
+- Files-list modules show the real file size instead of 0 B. Municipio only formats a float, and ACF stores the size as an integer.
+- Recommend modules show the Rek.ai filters (current page, URL level, include and exclude pages). The RekAI field group is still marked hidden in modularity-recommend.
 
 ## [1.2.4] - 2026-11-26
 

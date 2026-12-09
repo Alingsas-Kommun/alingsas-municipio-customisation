@@ -71,7 +71,8 @@
         gap: calc(var(--base, 8px) * 1);
     }
 
-    .c-header__item > .c-button {
+    .c-header__item > .c-button,
+    .c-header__item > .search-form > .c-button {
         --c-button-padding-x: calc(var(--base, 8px) * 0.75);
         --c-button-min-width: 0;
         min-width: 0;

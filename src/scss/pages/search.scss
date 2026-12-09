@@ -78,6 +78,21 @@ body.search {
     }
 }
 
+// Transparent modal buttons inherit --color--alpha-contrast. On this site
+// that resolves to the green button colour, so "Stäng" and the cross are
+// green on the dark backdrop. They should be white, like the modal heading.
+.t-search-modal.c-modal--transparent .c-modal__close.c-button {
+    --inherit-color-contrast: #fff;
+    --c-button-contrast: #fff;
+    color: #fff;
+
+    .c-button__label,
+    .c-button__label-text,
+    .c-icon {
+        color: #fff;
+    }
+}
+
 // The theme joins the modal field and submit into one control, and it cuts the
 // submit's left corners at every width. Below the 400px container the controls
 // stack, so that cut leaves a square edge on a full-width button.

@@ -5,6 +5,31 @@ Format loosely follows [Keep a Changelog](https://keepachangelog.com/).
 
 ## [Unreleased]
 
+## [1.2.8] - 2026-12-14
+
+### Fixed
+
+- Blockquotes show their quote icon again, in the primary green. Styleguide 3.x draws the icon as a CSS mask pointing at an SVG that 404s in Municipio's build, so the plugin now ships its own inline icon.
+- Blockquote text keeps the plain text colour with no background. Styleguide 3.x colours every child element and adds a right margin and border radius.
+
+## [1.2.7] - 2026-12-09
+
+### Changed
+
+- The same header item can use one margin on mobile and another on desktop. Mobile applies below 1248px. Desktop applies from 1248px. No margin, left, right, and both all follow the size you set them on.
+- The collapsible search button uses the same tight horizontal padding as the other header buttons.
+
+## [1.2.6] - 2026-12-09
+
+### Changed
+
+- The mobile menu button keeps the Meny label. It was hidden below 500px.
+- Header item spacing follows the customizer margin. No margin is tight, and left, right, and both add the theme's 16px utility. The flexible header's fixed gap and the header buttons' horizontal padding no longer sit on top of that.
+
+### Fixed
+
+- The search modal close button is white. Stäng and the cross inherited the green alpha contrast colour.
+
 ## [1.2.5] - 2026-12-08
 
 ### Changed

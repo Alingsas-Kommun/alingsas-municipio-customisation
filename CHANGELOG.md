@@ -5,6 +5,17 @@ Format loosely follows [Keep a Changelog](https://keepachangelog.com/).
 
 ## [Unreleased]
 
+## [1.3.0] - 2026-12-15
+
+### Added
+
+- Modularity module **Inläggslista** (`mod-posts-list`) backed by Municipio's native `municipio/posts-list-block`, so editors can place schema-backed event, job, and post lists on classic Modularity pages without using Gutenberg. Settings map 1:1 to the block, keep async filtering, search, taxonomy facets, pagination, and per-module anchor isolation, and load designs, date formats, meta keys, taxonomies, and schema presets (such as `Event` → `schema` / `startDate` / `asc`) dynamically from Municipio at runtime.
+- Admin drift warning on the **Inläggslista** edit screen when a future Municipio update adds or removes attributes on `municipio/posts-list-block`.
+
+### Changed
+
+- Nginx page-cache purging (`ModuleCachePurge`) also purges published pages that embed an **Inläggslista** (`mod-posts-list`) module for a changed or synced post type.
+
 ## [1.2.8] - 2026-12-14
 
 ### Fixed

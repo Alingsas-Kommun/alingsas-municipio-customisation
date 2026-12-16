@@ -5,6 +5,12 @@ Format loosely follows [Keep a Changelog](https://keepachangelog.com/).
 
 ## [Unreleased]
 
+## [1.3.1] - 2026-12-16
+
+### Fixed
+
+- Uploading a large-format PDF (a plan drawing or map of several metres) no longer produces a gigantic preview JPG in the media library. WordPress renders the first page at a fixed 128 dpi, which gave images of tens of thousands of pixels that could not be turned into thumbnails within the memory limit. The preview is now rendered at a resolution derived from the page size, so its longest side is at most 2560 px (filter `alingsas/pdf_preview_max_side`). Ordinary PDFs are unaffected, and existing previews are not changed; regenerate them with `wp media regenerate <attachment id>`.
+
 ## [1.3.0] - 2026-12-15
 
 ### Added
